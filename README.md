@@ -9,7 +9,7 @@
 <br><br>
 
 <img src="https://komarev.com/ghpvc/?username=abdullasiyad&label=PROFILE+VIEWS&color=00B4D8&style=for-the-badge"/>
-<img src="https://img.shields.io/github/followers/abdullasiyad?style=for-the-badge&logo=github&color=00B4D8&labelColor=0D1117"/>
+<a href="https://github.com/abdullasiyad"><img src="https://img.shields.io/badge/GitHub-Abdulla%20Siyad-181717?style=for-the-badge&logo=github&logoColor=white"/></a>
 <img src="https://img.shields.io/badge/STATUS-OPEN_TO_OPPORTUNITIES-success?style=for-the-badge"/>
 <img src="https://img.shields.io/badge/GRADUATED-2026-blueviolet?style=for-the-badge"/>
 <img src="https://img.shields.io/badge/SECURE_CODING-OWASP_TOP_10-critical?style=for-the-badge&logo=owasp&logoColor=white"/>
@@ -118,12 +118,12 @@ Mission:
 
 ### Programming & Development
 
-| Category          | Technologies                                                                  |
-| ----------------- | ----------------------------------------------------------------------------- |
-| 💻 **Languages**  | Java, Python, C, C++, JavaScript, SQL                                         |
+| Category           | Technologies                                                                  |
+| -----------------  | ----------------------------------------------------------------------------- |
+| 💻 **Languages**  | Java, Python, JavaScript, SQL                                                 |
 | 🌐 **Backend**    | Java, Spring Boot, REST APIs, Spring Security                                 |
 | 🎨 **Frontend**   | HTML, CSS, JavaScript, React, Vite, Tailwind CSS                              |
-| 🗄️ **Databases** | MySQL, MongoDB                                                                |
+| 🗄️ **Databases**  | MySQL, MongoDB                                                                |
 | 🔐 **Security**   | OWASP Top 10, JWT, RBAC, Authentication, Authorization, Secure Coding         |
 | 🧰 **Tools**      | Git, GitHub, Maven, Postman, VS Code                                          |
 | ☁️ **Cloud**      | AWS Fundamentals                                                              |
@@ -155,7 +155,7 @@ Mission:
 <td width="50%" valign="top">
 
 <h3>
-<a href="https://scotlenclothing.vercel.app">🛒 SCOT Len — E-Commerce Platform</a>
+<a href="https://scotlenclothing.vercel.app">🛒 SCOTLen — E-Commerce Platform</a>
 </h3>
 
 **React.js • Vite • Tailwind CSS • Node.js • Express.js • Prisma • MySQL • JWT**
@@ -164,7 +164,7 @@ Mission:
 <img src="https://img.shields.io/badge/🌐_Live_Demo-00B4D8?style=for-the-badge&logo=vercel&logoColor=white"/>
 </a>
 
-<a href="https://github.com/abdullasiyad/scotlenclothing">
+<a href="https://github.com/abdullasiyad/scotlenclothing.vercel.app">
 <img src="https://img.shields.io/badge/💻_Repository-181717?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
 
@@ -185,7 +185,7 @@ Mission:
 <a href="https://github.com/abdullasiyad/Object-Detection-Behavior-Analysis">🎥 Real-Time Object Detection & Behavior Analysis</a>
 </h3>
 
-**Python • YOLOv8 • Ultralytics • ByteTrack • LSTM • TensorFlow/Keras • OpenCV • NumPy • Scikit-learn • Roboflow**
+**Python • YOLOv8 • ByteTrack • LSTM • TensorFlow/Keras • OpenCV • NumPy • Scikit-learn • Roboflow**
 
 <a href="https://github.com/abdullasiyad/Object-Detection-Behavior-Analysis">
 <img src="https://img.shields.io/badge/💻_Repository-181717?style=for-the-badge&logo=github&logoColor=white"/>
@@ -193,13 +193,12 @@ Mission:
 
 <br><br>
 
-* Developed a computer-vision pipeline for real-time object detection and behavioral analysis
-* Used **YOLOv8** for object detection and **OpenCV** for video processing
-* Implemented tracking and temporal feature extraction for behavior analysis
-* Used **LSTM with TensorFlow/Keras** for temporal behavior classification
+* Developed a computer-vision pipeline for **bee detection, tracking, and behavioral analysis.**
+* Used **YOLOv8m** for bee detection and **OpenCV** for video processing
+* Implemented **ByteTrack** for bee tracking and temporal feature extraction
+* Used **LSTM with TensorFlow/Keras** to classify bee behaviors from temporal sequences
 * Achieved approximately **85% classification accuracy** on the evaluated behavior dataset
 * Used **Roboflow** for dataset preparation and annotation workflows
-
 </td>
 
 </tr>
@@ -285,12 +284,43 @@ My development and security learning is supported by fundamentals in:
 
 <div align="center">
 
-<img src="https://img.shields.io/badge/CS50x-Harvard_University-A51C30?style=for-the-badge&logo=harvard&logoColor=white"/>
-<img src="https://img.shields.io/badge/AWS_Developer-Infosys_Springboard-FF9900?style=for-the-badge&logo=amazonaws&logoColor=white"/>
-<img src="https://img.shields.io/badge/Networking_Basics-Cisco_Networking_Academy-1BA0D7?style=for-the-badge&logo=cisco&logoColor=white"/>
-<img src="https://img.shields.io/badge/Python_Programming-IIT_Bombay-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
-<img src="https://img.shields.io/badge/Cybersecurity_%26_Secure_Coding-SOC%2FPentesting_Fundamentals-critical?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/Domestic_Biometric_Data_Operator-Skill_India%20%7C%20NSDC%20%7C%20NASSCOM-0D1117?style=for-the-badge"/>
+<!-- Row 1 -->
+
+<a href="https://lnkd.in/p/grr9MeZU" target="_blank">
+  <img src="https://img.shields.io/badge/CS50x-Harvard_University-A51C30?style=for-the-badge&logo=harvard&logoColor=white" alt="CS50x - Harvard University"/>
+</a>
+
+<a href="https://lnkd.in/p/gxH7UB-w" target="_blank">
+  <img src="https://img.shields.io/badge/AWS_Developer-Infosys_Springboard-FF9900?style=for-the-badge&logo=amazonaws&logoColor=white" alt="AWS Developer - Infosys Springboard"/>
+</a>
+
+<a href="https://lnkd.in/p/g_Fer8rq" target="_blank">
+  <img src="https://img.shields.io/badge/Networking_Basics-Cisco_Networking_Academy-1BA0D7?style=for-the-badge&logo=cisco&logoColor=white" alt="Networking Basics - Cisco Networking Academy"/>
+</a>
+
+<a href="https://lnkd.in/p/g3kjFrDB" target="_blank">
+  <img src="https://img.shields.io/badge/Python_Programming-IIT_Bombay-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python Programming - IIT Bombay"/>
+</a>
+
+<br><br>
+
+<!-- Row 2 -->
+
+<a href="https://lnkd.in/p/gQDQdmfU" target="_blank">
+  <img src="https://img.shields.io/badge/Domestic_Biometric_Data_Operator-Skill_India%20%7C%20NSDC-0D1117?style=for-the-badge" alt="Domestic Biometric Data Operator - Skill India"/>
+</a>
+
+<a href="https://lnkd.in/p/gNHk-9Yj" target="_blank">
+  <img src="https://img.shields.io/badge/Data_Analytics_%26_Forensic_Technology-Deloitte-86BC25?style=for-the-badge&logo=deloitte&logoColor=white" alt="Data Analytics and Forensic Technology - Deloitte"/>
+</a>
+
+<a href="https://courses.cognitiveclass.ai/certificates/7b571f83753f47bd81729fd2579e9ed0" target="_blank">
+  <img src="https://img.shields.io/badge/Hadoop_101-IBM-052FAD?style=for-the-badge&logo=ibm&logoColor=white" alt="Hadoop 101 - IBM"/>
+</a>
+
+<a href="https://courses.cognitiveclass.ai/certificates/bb08f9e8b0844e4d82a7a37d1436f0b0" target="_blank">
+  <img src="https://img.shields.io/badge/Big_Data_101-IBM-052FAD?style=for-the-badge&logo=ibm&logoColor=white" alt="Big Data 101 - IBM"/>
+</a>
 
 </div>
 
@@ -316,22 +346,6 @@ Software Engineering
     ├── SQL & Database Design
     └── System Design Fundamentals
 ```
-
----
-
-## 📊 GitHub Analytics
-
-<div align="center">
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=abdullasiyad&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00B4D8&icon_color=00B4D8&text_color=E8E8FF"/>
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=abdullasiyad&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00B4D8&text_color=E8E8FF"/>
-
-<br><br>
-
-<img width="100%" src="https://streak-stats.demolab.com?user=abdullasiyad&theme=tokyonight&hide_border=true&background=0D1117&ring=00B4D8&fire=00B4D8&currStreakNum=E8E8FF"/>
-
-</div>
 
 ---
 
