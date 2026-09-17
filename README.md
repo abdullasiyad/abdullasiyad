@@ -39,7 +39,6 @@ Focus:
 Education:
   Degree: B.Tech, Computer Science
   Institution: P.A. College of Engineering, Karnataka
-  CGPA: 7.5 / 10
   Graduation: 2026
 
 Recent Experience:
@@ -146,7 +145,7 @@ Mission: "Writing resilient, secure backend systems that scale."
 ## 🎓 Education
 
 **Bachelor of Technology in Computer Science**
-P.A. College of Engineering, Karnataka, India | 2022 – 2026 | CGPA: 7.5/10
+P.A. College of Engineering, Karnataka, India | 2022 – 2026
 
 Relevant Coursework: Data Structures & Algorithms, Software Design Principles, DBMS, Computer Networks
 
