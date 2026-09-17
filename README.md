@@ -110,8 +110,8 @@ Mission: "Writing resilient, secure backend systems that scale."
 <tr>
 <td width="50%" valign="top">
 
-### 🛒 E-Commerce Backend REST API System
-**Java • Spring Boot • MySQL • Postman**
+### <a href="https://scotlenclothing.vercel.app">🛒 E-Commerce Backend REST API System</a>
+**• React.js • Vite • Tailwind CSS • Node.js • Express.js • Prisma • MySQL • JWT**
 
 - Architected RESTful services for authentication, catalog handling, and order processing
 - Secured endpoints using Spring Security and stateless JWT tokens; verified reliability via Postman test suites
@@ -125,8 +125,8 @@ Mission: "Writing resilient, secure backend systems that scale."
 </td>
 <td width="50%" valign="top">
 
-### 🎥 Real-Time Object Detection & Behavior Analysis
-**Python • YOLOv8 • TensorFlow • PyTorch**
+### <a href="https://github.com/abdullasiyad/Object-Detection-Behavior-Analysis">🎥 Real-Time Object Detection & Behavior Analysis</a>
+**Python • YOLOv8m • Ultralytics • ByteTrack • LSTM • TensorFlow/Keras • OpenCV • NumPy • Scikit-learn • Roboflow • Kaggle • Git • GitHub**
 
 - Deployed deep learning models (TensorFlow, PyTorch, OpenCV) for a real-time computer vision pipeline
 - Achieved **85% classification accuracy** on temporal behavior analysis across 2,500+ annotated samples
